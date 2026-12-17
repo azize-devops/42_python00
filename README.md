@@ -28,8 +28,8 @@ no `if __name__ == "__main__":` block, no direct calls, no code outside function
 ## 🚀 Instructions
 
 ```bash
-git clone https://github.com/azize-devops/python00.git
-cd python00
+git clone https://github.com/azize-devops/42_python00.git
+cd 42_python00
 ```
 
 `main.py` (provided by the subject) imports the exercise files from its own folder, so copy
